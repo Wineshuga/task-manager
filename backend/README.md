@@ -23,7 +23,7 @@ This folder contains the Django backend for the Tasky app.
     ```bash
     python -m venv venv
     source venv/bin/activate  # Linux/macOS
-    venv\Scripts\activate     # Windows
+    .venv\Scripts\activate     # Windows
     ```
 
 2. Install Dependencies
@@ -42,8 +42,14 @@ This folder contains the Django backend for the Tasky app.
     python manage.py migrate
     ```
 5. Start server:
+   For local development
    ```bash
    python manage.py runserver
+   ```
+
+   For production:
+   ```bash
+   gunicorn config.wsgi:application --bind 0.0.0.0:$PORT
    ```
 
 ## API Endpoints

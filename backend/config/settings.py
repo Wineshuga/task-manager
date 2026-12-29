@@ -128,7 +128,7 @@ AUTH_PASSWORD_VALIDATORS = [
 
 CORS_ALLOWED_ORIGINS = [
     "http://localhost:5173",
-    "https://task-manager-azure-xi.vercel.app",
+    "https://task-manager-frontend-fxdd.onrender.com",
     "https://dww7f9l5ronpp.cloudfront.net",
 ]
 
